@@ -1,6 +1,6 @@
 {
-  "sha": "5f48149515ebe95696aeee431b17b2488b7a134f",
-  "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/5f48149515ebe95696aeee431b17b2488b7a134f",
+  "sha": "2b14434f16b6dcdf3b4f072863152acf5834f4cb",
+  "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/2b14434f16b6dcdf3b4f072863152acf5834f4cb",
   "tree": [
     {
       "path": ".github",
@@ -6487,15 +6487,15 @@
       "path": "goose",
       "mode": "040000",
       "type": "tree",
-      "sha": "2d6cf0dab92a65cf39efde9fec75be37326f5fd8",
-      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/2d6cf0dab92a65cf39efde9fec75be37326f5fd8"
+      "sha": "d35b0abad99c1da6f14a403977502f3377652059",
+      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/d35b0abad99c1da6f14a403977502f3377652059"
     },
     {
       "path": "goose/covers",
       "mode": "040000",
       "type": "tree",
-      "sha": "91bff0fe2612cf8783b8e0734a0db475a5244d97",
-      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/91bff0fe2612cf8783b8e0734a0db475a5244d97"
+      "sha": "26ad99b4c8aefd35ffc86cd3d1e69096a73e17b9",
+      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/26ad99b4c8aefd35ffc86cd3d1e69096a73e17b9"
     },
     {
       "path": "goose/covers/2019",
@@ -6769,8 +6769,8 @@
       "path": "goose/covers/2026",
       "mode": "040000",
       "type": "tree",
-      "sha": "6cc072cc6e70e88edf615ae047c7177bc9a6fd57",
-      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/6cc072cc6e70e88edf615ae047c7177bc9a6fd57"
+      "sha": "845b1b6a949ac806e76556a20dd787cd1018e435",
+      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/trees/845b1b6a949ac806e76556a20dd787cd1018e435"
     },
     {
       "path": "goose/covers/2026/2026-06-13.jpg",
@@ -7141,6 +7141,14 @@
       "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/blobs/5704c217186760105ec1a535c91ba5a6786d89bf"
     },
     {
+      "path": "goose/covers/2026/2026-11-16.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cbcf257f15cc89f3225e0da5ea9d66a0dfd19f4",
+      "size": 863571,
+      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/blobs/0cbcf257f15cc89f3225e0da5ea9d66a0dfd19f4"
+    },
+    {
       "path": "goose/covers/2026/2026-11-18.jpg",
       "mode": "100644",
       "type": "blob",
@@ -7171,6 +7179,14 @@
       "sha": "459fc286175ff9f53f826244e0973982678c0b2c",
       "size": 709183,
       "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/blobs/459fc286175ff9f53f826244e0973982678c0b2c"
+    },
+    {
+      "path": "goose/covers/2026/2026-11-21_1.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85cc981f6abd7bd5dc08b65fb072f7b2812b8336",
+      "size": 846798,
+      "url": "https://api.github.com/repos/lilbud/bootleg_covers/git/blobs/85cc981f6abd7bd5dc08b65fb072f7b2812b8336"
     },
     {
       "path": "mccartney",
