@@ -29,15 +29,17 @@ I instead settled on a different tool, using a local AI model named `glm-ocr`. I
 
 Here is a comparison between Tesseracts result and that from GLM:
 
+## Page 4
+
 {% include figure popup=true img1="/assets/img/blog/2026-12-22-on-tour/004.jpg" alt="A scan of Page 4 of the original book before being run through OCR" caption="A scan of Page 4 of the original book before being run through OCR" %}
 
-## Tesseract
+### Tesseract
 
 ```
 40.5. 1141'S TRUE. Our task is basic: to slow down the Springsteen phenomenon for a little while and
 see if catching it at a new angle will help find a way to hold on to a bigger piece of all that activity.
 ```
-## GLM
+### GLM
 
 ```
 ALL THAT’S TRUE. Our task is basic: to slow down the Springsteen phenomenon for a little while and see if catching it at a new angle will help find a way to hold on to a bigger piece of all that activity.
@@ -45,14 +47,16 @@ ALL THAT’S TRUE. Our task is basic: to slow down the Springsteen phenomenon fo
 
 This is just a small example. The result is much better with GLM across the board. And this is one of the "better" page images. When the image is utter crap you get this:
 
+## Page 22
+
 {% include figure popup=true img1="/assets/img/blog/2026-12-22-on-tour/022.jpg" alt="A scan of Page 22 of the original book before being run through OCR" caption="A scan of Page 22 of the original book before being run through OCR" %}
 
-## Tesseract
+### Tesseract
 
 ```
 ON A DARK AND STORMY night in the spring of 1965, Tex Vinyard answered a knock on the door of his two-family house in Frechold, New Jersey. Tex, a blus-tering, slope-shouldered gan, opened the door toa
 ```
-## GLM
+### GLM
 
 ```
 ON A DARK AND STORMY night in the spring of 1965, Tex Vinyard answered a knock on the door of his two-family house in Freehold, New Jersey. Tex, a blustering, slope-shouldered man, opened the door to a
@@ -75,5 +79,5 @@ With the exception of an opening blurb by me, which is a much shorter version of
 
 The book will be available on Archive.org, and an up to date link will be available at the top of this post. If any updated versions are released, the link will be updated and a note will be added as well.
 
-Thanks for reading,
+Thanks for reading,  
 Brian (December 22, 2026)
